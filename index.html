@@ -2,45 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#1d1033">
-  <meta name="description" content="Build a casino, feed the crowds and grow an empire that keeps earning while you are away.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Idle Empire</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d1033'/%3E%3Cpath d='M4 28V15h7v13zM13 28V5h8v23zM23 28V11h6v17z' fill='%23ffc53d'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <p class="wordmark">Idle Empire</p>
-    <p class="money" id="money">$0</p>
-    <p class="income" id="income">+$0/s</p>
-  </header>
-  <nav class="tabs" id="tabs" aria-label="Businesses"></nav>
-  <main id="screens"></main>
-
-  <div class="toast" id="toast" role="status"></div>
-
-  <dialog id="away" aria-labelledby="away-title">
-    <h2 id="away-title">While you were away</h2>
-    <p class="away-earned" id="away-earned"></p>
-    <dl>
-      <div><dt>Time away</dt><dd id="away-time"></dd></div>
-      <div><dt>Time paid</dt><dd id="away-paid"></dd></div>
-    </dl>
-    <p id="away-note"></p>
-    <form method="dialog"><button class="btn" autofocus>Back to work</button></form>
-  </dialog>
-
-  <dialog id="ask" aria-labelledby="ask-title">
-    <h2 id="ask-title"></h2>
-    <p id="ask-body"></p>
-    <form method="dialog" class="row">
-      <button class="btn quiet" value="no" id="ask-no" autofocus>Cancel</button>
-      <button class="btn" value="yes" id="ask-yes"></button>
-    </form>
-  </dialog>
-
-  <noscript>Idle Empire needs JavaScript to run. Turn it on and reload the page.</noscript>
+  <canvas id="screen" aria-hidden="true"></canvas>
+  <div id="buttons"></div>
+  <noscript>Idle Empire needs JavaScript.</noscript>
   <script type="module" src="src/main.js"></script>
 </body>
 </html>
